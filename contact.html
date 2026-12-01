@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | The Black Cat Bakery</title>
+<meta name="description" content="Order pastry boxes, cakes, or catering from The Black Cat Bakery.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="logo-swap" aria-hidden="true"><img class="logo-a" src="images/logo.svg" alt="" width="51" height="42"><img class="logo-b" src="images/logo-hover.svg" alt="" width="51" height="42"></span>The Black Cat Bakery</a>
+    <nav aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="testimonials.html">Testimonials</a><a href="contact.html" aria-current="page">Contact</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="wrap page-head">
+  <h1>Contact</h1>
+  <p class="lead">Tell us what you want to order and the date of your event. Please mention any allergies. We may take 1 to 3 business days to respond.</p>
+</section>
+
+<section class="wrap split contact">
+  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <label for="name">Your name</label>
+    <input id="name" name="name" type="text" autocomplete="name" required>
+    <label for="email">Email address</label>
+    <input id="email" name="email" type="email" autocomplete="email" required>
+    <label for="type">What would you like?</label>
+    <select id="type" name="order_type">
+      <option>Pastry boxes</option><option>Catering (event or office)</option><option>Celebration cake</option><option>Something else</option>
+    </select>
+    <label for="date">Date needed</label>
+    <input id="date" name="date_needed" type="date">
+    <label for="guests">Guests or number of pieces</label>
+    <input id="guests" name="guests" type="number" min="1">
+    <label for="message">Flavors, allergies, and other details</label>
+    <textarea id="message" name="message" rows="5" placeholder="Favorite flavors, allergies, pickup or delivery, budget"></textarea>
+    <button class="btn" type="submit">Send request</button>
+  </form>
+
+  <aside class="details">
+    <h2>Other ways to reach us</h2>
+    <p><strong>Email</strong><br><a href="mailto:events@theblackcatbakery.example">events@theblackcatbakery.example</a></p>
+    <p><strong>Phone</strong><br><a href="tel:+13159920199">315.992.0199</a></p>
+    <p><strong>Hours</strong><br>Monday to Friday, 9 am to 4 pm</p>
+    <h2>Follow our work</h2>
+    <p class="social">
+      <a href="https://www.linkedin.com/in/ila-maroney-b92169451/" rel="noopener">LinkedIn</a>
+      <a href="https://www.instagram.com/therealzetazot/" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/moon.man.3150807" rel="noopener">Facebook</a>
+    </p>
+  </aside>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div>
+      <p class="brand-line">The Black Cat Bakery</p>
+      <p>Specialty bakery and catering. French pastry and East Asian baked goods.</p>
+    </div>
+    <div>
+      <p><a href="mailto:events@theblackcatbakery.example">events@theblackcatbakery.example</a><br><a href="tel:+13159920199">315.992.0199</a></p>
+    </div>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/ila-maroney-b92169451/" rel="noopener">LinkedIn</a>
+      <a href="https://www.instagram.com/therealzetazot/" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/moon.man.3150807" rel="noopener">Facebook</a>
+    </div>
+  </div>
+  <p class="wrap legal">&copy; 2026 The Black Cat Bakery. Mock website for a class project.</p>
+</footer>
+</body>
+</html>
